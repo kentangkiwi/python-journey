@@ -1,6 +1,5 @@
 name = input("What's your name? ")
-print("Hello, " + name + "! Welcome to coding.")
+age = int(input("How old are you? "))
 
-age = input("How old are you? ")
-print("You are " + age + " years old. That's great!")
-
+print(f"Hello, {name}! You are {age} years old.")
+print(f"In 5 years, you will be {age + 5} years old.")
