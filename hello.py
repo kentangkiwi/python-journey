@@ -1,3 +1,5 @@
 name=input("What's your name? ")
 print("Hello, " + name + "! Welcome to coding.")
 print("Nice to meet you!")
+color=input("What's your favorite color? ")
+print(color + " ? You have a great taste in colors!")
